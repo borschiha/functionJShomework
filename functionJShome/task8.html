@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Задание 8</title>
+</head>
+
+<body>
+    <h2>Время в секундах</h2>
+    <p id="res"></p>
+    <script>
+        function toSec(h, m, s) { return h * 3600 + m * 60 + s; }
+        let h = Number(prompt('Часы')); let m = Number(prompt('Минуты')); let s = Number(prompt('Секунды'));
+        res.textContent = 'Секунд: ' + toSec(h, m, s);
+    </script>
+</body>
+
+</html>

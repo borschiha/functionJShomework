@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Задание 10</title>
+</head>
+
+<body>
+    <h2>Разница между двумя датами</h2>
+    <p id="res"></p>
+    <script>
+        function fix(x) { return x < 10 ? '0' + x : x; }
+        function toSec(h, m, s) { return h * 3600 + m * 60 + s; }
+        function conv(t) { let h = Math.floor(t / 3600); let m = Math.floor((t % 3600) / 60); let s = t % 60; return `${fix(h)}:${fix(m)}:${fix(s)}`; }
+
+
+        let h1 = Number(prompt('Дата 1 — часы')); let m1 = Number(prompt('Дата 1 — минуты')); let s1 = Number(prompt('Дата 1 — секунды'));
+        let h2 = Number(prompt('Дата 2 — часы')); let m2 = Number(prompt('Дата 2 — минуты')); let s2 = Number(prompt('Дата 2 — секунды'));
+
+
+        let diff = Math.abs(toSec(h1, m1, s1) - toSec(h2, m2, s2));
+        res.textContent = 'Разница: ' + conv(diff);
+    </script>
+</body>
+
+</html>

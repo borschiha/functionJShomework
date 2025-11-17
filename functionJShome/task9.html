@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Задание 9</title>
+</head>
+
+<body>
+    <h2>Секунды → чч:мм:сс</h2>
+    <p id="res"></p>
+    <script>
+        function fix(x) { return x < 10 ? '0' + x : x; }
+        function conv(t) {
+            let h = Math.floor(t / 3600);
+            let m = Math.floor((t % 3600) / 60);
+            let s = t % 60;
+            return `${fix(h)}:${fix(m)}:${fix(s)}`;
+        }
+        let sec = Number(prompt('Секунды'));
+        res.textContent = conv(sec);
+    </script>
+</body>
+
+</html>

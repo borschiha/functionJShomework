@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>Задание 5</title>
+</head>
+
+<body>
+  <h2>Совершенное число</h2>
+  <p id="res"></p>
+  <script>
+    function perfect(n) {
+      let s = 0;
+      for (let i = 1; i <= n / 2; i++) if (n % i === 0) s += i;
+      return s === n;
+    }
+    let num = Number(prompt('Число'));
+    res.textContent = perfect(num) ? 'Совершенное' : 'Не совершенное';
+  </script>
+</body>
+
+</html>
